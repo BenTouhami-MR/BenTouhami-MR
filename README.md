@@ -11,7 +11,7 @@ https://bentouhami-mr.github.io/Portfolio/)
 
 - 📫 How to reach me **bentouhamimohamedrida@gmail.com**
 
-- 🌱 I'm currently learning **Deep Learning, Advanced Cloud Architectures, MLOps**
+- 🌱 I'm currently enhancing my competencies in **Big Data, Data Pipelines, Machine Learning/Deep Learning, DevOps, and MLOps**
 
 - ⚡ Fun fact: I love solving complex data problems and building end-to-end solutions!
 
